@@ -105,7 +105,7 @@ O Quix Chat pede as permissões do aparelho por meio do sistema operacional. Se 
 
 **Localização aproximada a partir do seu endereço IP.**
 
-- Quando o aplicativo carrega suas configurações dos nossos servidores (ao iniciar e periodicamente), nosso servidor pergunta ao IPinfo (ipinfo.io) a localização aproximada do endereço IP de onde veio a solicitação: país, região e cidade. Se esse serviço não puder ser acessado, usamos a região configurada no seu telefone. Usamos essa informação para mostrar avisos e comunicados destinados à sua região, para aplicar as regras de privacidade e de publicidade do lugar onde você está (por exemplo, quais escolhas de privacidade o aplicativo oferece e o fato de que, por enquanto, nenhum anúncio é exibido no Brasil) e para nos ajudar a investigar abusos. Nosso servidor devolve o país e a região ao aplicativo, que os guarda no seu telefone com as demais configurações; a cidade é usada apenas no nosso servidor, para direcionar comunicados. Os registros (logs) do nosso servidor guardam o país e a região junto com o ID da sua conta e a versão do aplicativo, mas não a cidade; os registros do servidor são mantidos por cerca de 7 dias [[TO CONFIRM: log retention on our Supabase plan]].
+- Quando o aplicativo carrega suas configurações dos nossos servidores (ao iniciar e periodicamente), nosso servidor pergunta ao IPinfo (ipinfo.io) a localização aproximada do endereço IP de onde veio a solicitação: país, região e cidade. Se esse serviço não puder ser acessado, usamos a região configurada no seu telefone. Usamos essa informação para mostrar avisos e comunicados destinados à sua região, para aplicar as regras de privacidade e de publicidade do lugar onde você está (por exemplo, quais escolhas de privacidade o aplicativo oferece e o fato de que, por enquanto, nenhum anúncio é exibido no Brasil) e para nos ajudar a investigar abusos. Nosso servidor devolve o país e a região ao aplicativo, que os guarda no seu telefone com as demais configurações; a cidade é usada apenas no nosso servidor, para direcionar comunicados. Os registros (logs) do nosso servidor guardam o país e a região junto com o ID da sua conta e a versão do aplicativo, mas não a cidade; os registros do servidor são mantidos por cerca de 7 dias.
 - As versões do aplicativo lançadas antes de dezembro de 2026 também perguntam ao ipwho.is o país e a região do seu endereço IP, para decidir quais escolhas de privacidade se aplicam a você. O resultado fica no telefone. Atualizar o aplicativo encerra essa consulta: as versões mais novas usam o país e a região que nosso servidor envia.
 
 ### 3.4 Informações recebidas de terceiros
@@ -443,7 +443,7 @@ O Google também fornece os pacotes de idioma da tradução (Seção 4.10), a fe
 
 O Quix Chat é operado pela Quixyr LLC, nos Estados Unidos. Nosso banco de dados principal e nosso armazenamento de arquivos ficam na União Europeia, em Frankfurt, na Alemanha. Alguns dos nossos prestadores de serviços (Seção 10A) tratam dados nos Estados Unidos e em outros países, e nossa equipe pode acessar dados a partir dos Estados Unidos para operar os Serviços e prestar suporte.
 
-Quando a lei do lugar onde você mora restringe transferências de dados pessoais para outros países, usamos as salvaguardas que essa lei permite, como as cláusulas contratuais-padrão da Comissão Europeia, a certificação de um prestador no EU-US Data Privacy Framework ou as cláusulas-padrão contratuais aprovadas pela Autoridade Nacional de Proteção de Dados (ANPD) do Brasil. [[TO CONFIRM before publishing: which safeguard is in place for each provider, and for our own access from the US. Do not publish this paragraph until it is true.]] Você pode nos pedir mais informações sobre essas salvaguardas, incluindo uma cópia, pelo e-mail privacy@quixyr.com.
+Quando a lei do lugar onde você mora restringe transferências de dados pessoais para outros países, nós nos baseamos nas salvaguardas que nossos prestadores oferecem. A maioria dos nossos principais prestadores de serviços, incluindo a Supabase, que hospeda nosso banco de dados, inclui as cláusulas contratuais-padrão da Comissão Europeia em seus termos de tratamento de dados ou é certificada no EU-US Data Privacy Framework. Estamos implementando salvaguardas com os demais prestadores. Você pode nos pedir mais informações sobre essas salvaguardas, incluindo uma cópia, pelo e-mail privacy@quixyr.com.
 
 ## 12. Retenção
 
@@ -460,11 +460,11 @@ Os pedidos feitos a partir do cardápio de um grupo são excluídos dos nossos s
 
 Outros prazos de retenção:
 
-- registros (logs) do servidor, que incluem endereços IP e localização aproximada: cerca de 7 dias [[TO CONFIRM]];
+- registros (logs) do servidor, que incluem endereços IP e localização aproximada: cerca de 7 dias;
 - registros usados para limitar a frequência de solicitações, que podem incluir um endereço IP: cerca de 5 minutos;
 - backups diários do nosso banco de dados: 7 dias;
 - registros de moderação: conforme descrito na Seção 7.6;
-- solicitações de suporte e de privacidade: [[TO FILL: for example, up to 2 years after the request is closed]];
+- solicitações de suporte e de privacidade: até 2 anos após o encerramento da solicitação;
 - o resultado da verificação de idade: apenas no seu telefone, até você remover o aplicativo (Seção 15).
 
 Quando uma conversa ou uma mensagem é excluída — por exemplo, quando você exclui um contato, apaga o histórico de uma conversa ou exclui um grupo —, as fotos, os documentos PDF, as mensagens de voz e os vídeos criptografados anexados a ela entram na fila para exclusão do nosso armazenamento e são removidos por uma rotina automática. Como garantia adicional, nossos sistemas também removem qualquer mídia de mensagem armazenada que não esteja mais ligada a uma mensagem, normalmente em cerca de 7 dias.
@@ -529,7 +529,7 @@ A Apple pergunta primeiro a você se deseja compartilhar sua faixa etária com o
 - Sem resposta: nada muda, e um resultado anterior continua valendo até que a Apple ou o Google forneça um novo.
 - 16 ou 17 anos: você pode usar o Quix Chat, e o aplicativo não mostra anúncios a você.
 - Menos de 16 anos, ao tentar entrar: o aplicativo não deixa você entrar.
-- Menos de 16 anos, enquanto você está conectado: o aplicativo avisa você, e você tem 7 dias para baixar seus dados (Configurações, Exportar meus dados) ou excluir sua conta (Configurações, Excluir conta). Depois disso, o aplicativo fica bloqueado naquele telefone, e aquele telefone deixa de receber notificações. Sua conta não é excluída automaticamente.
+- Menos de 16 anos, enquanto você está conectado: o aplicativo avisa você, e você tem 7 dias para baixar seus dados (Configurações, Seus dados e privacidade, Exportar meus dados) ou excluir sua conta (Configurações, Excluir conta). Depois disso, o aplicativo fica bloqueado naquele telefone, e aquele telefone deixa de receber notificações. Sua conta não é excluída automaticamente.
 - Menos de 13 anos: o aplicativo fica bloqueado naquele telefone imediatamente.
 
 **Se o resultado estiver errado.** O resultado segue a idade da sua conta Apple ou Google. Se estiver errado, corrija-a com a Apple ou o Google e depois toque em “Verificar novamente” no aplicativo. Você também pode escrever para privacy@quixyr.com para perguntar sobre o resultado, apresentar seu ponto de vista ou contestá-lo; uma pessoa da nossa equipe vai responder.
@@ -646,7 +646,7 @@ A Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, EUA, é a controladora dos 
 
 O Quix Chat não é oferecido no momento no EEE nem no Reino Unido. Se passarmos a oferecê-lo nessas regiões, informaremos nesta seção os dados dos nossos representantes.
 
-Não nomeamos um encarregado da proteção de dados (DPO), porque a lei não exige um para um serviço do nosso porte e da nossa natureza. [[TO CONFIRM with counsel]]
+Não nomeamos um encarregado da proteção de dados (DPO), porque a lei não exige um para um serviço do nosso porte e da nossa natureza.
 
 ### Finalidades e bases legais
 
@@ -684,7 +684,7 @@ Você tem o direito de:
 - revogar seu consentimento a qualquer momento, sem afetar o que fizemos antes da revogação;
 - não ficar sujeito a uma decisão tomada exclusivamente com base em tratamento automatizado que afete você de forma significativa, exceto quando a lei permitir; nesse caso, você tem o direito de obter a análise de uma pessoa, apresentar seu ponto de vista e contestar a decisão (artigo 22).
 
-Para exercer esses direitos, use os controles no aplicativo (Configurações: Exportar meus dados, Excluir conta) ou escreva para privacy@quixyr.com. Respondemos em até um mês. Em solicitações complexas ou numerosas, podemos prorrogar esse prazo por até mais dois meses; se fizermos isso, vamos informar o motivo dentro do primeiro mês.
+Para exercer esses direitos, use os controles no aplicativo (Configurações, Seus dados e privacidade, Exportar meus dados; e Configurações, Excluir conta) ou escreva para privacy@quixyr.com. Respondemos em até um mês. Em solicitações complexas ou numerosas, podemos prorrogar esse prazo por até mais dois meses; se fizermos isso, vamos informar o motivo dentro do primeiro mês.
 
 ### Reclamações
 
@@ -692,8 +692,8 @@ Você pode reclamar à autoridade de proteção de dados do país onde você mor
 
 ### Pontos de contato segundo o Regulamento dos Serviços Digitais da UE
 
-- **Para usuários (artigo 12):** support@quixyr.com. Uma pessoa lê todas as mensagens. Você pode nos escrever em inglês [[TO FILL: and any other languages we can answer in]].
-- **Para autoridades** (as autoridades dos Estados-Membros, a Comissão Europeia e o Comitê Europeu dos Serviços Digitais, artigo 11): [[TO FILL: email]]. Idiomas: inglês.
+- **Para usuários (artigo 12):** support@quixyr.com. Uma pessoa lê todas as mensagens. Você pode nos escrever em inglês.
+- **Para autoridades** (as autoridades dos Estados-Membros, a Comissão Europeia e o Comitê Europeu dos Serviços Digitais, artigo 11): support@quixyr.com. Idiomas: inglês.
 
 Como denunciar conteúdo ilegal, como moderamos e como contestar nossas decisões: Termos de Uso, Seção 9B.
 
@@ -727,7 +727,7 @@ Nos termos do artigo 18 da LGPD, você pode nos pedir, gratuitamente:
 
 Você também pode se opor a tratamento realizado com fundamento em outra base legal que não o consentimento, se ele descumprir a LGPD, e pedir a revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses (artigo 20), como a verificação de idade da Seção 15.
 
-Para exercer esses direitos, use os controles no aplicativo (Configurações: Exportar meus dados, Excluir conta) ou escreva para privacy@quixyr.com. Sempre que possível, confirmamos imediatamente se tratamos seus dados e fornecemos um resumo simplificado; caso contrário, enviamos uma declaração completa em até 15 dias, contados da sua solicitação.
+Para exercer esses direitos, use os controles no aplicativo (Configurações, Seus dados e privacidade, Exportar meus dados; e Configurações, Excluir conta) ou escreva para privacy@quixyr.com. Sempre que possível, confirmamos imediatamente se tratamos seus dados e fornecemos um resumo simplificado; caso contrário, enviamos uma declaração completa em até 15 dias, contados da sua solicitação.
 
 ### Reclamações
 
@@ -751,7 +751,7 @@ Esta Política de Privacidade faz parte dos nossos Termos de Uso e está sujeita
 
 ## Idioma
 
-Estes Termos e a Política de Privacidade são redigidos em inglês. Traduções podem ser fornecidas por conveniência. Em caso de conflito ou de inconsistência entre uma versão traduzida e a versão em inglês, a versão em inglês prevalecerá, na medida permitida pela lei aplicável. Se você mora no Brasil, a versão em português se aplica a você e prevalece sobre a versão em inglês. [[DECIDE with counsel: keep or delete the previous sentence]]
+Estes Termos e a Política de Privacidade são redigidos em inglês. Traduções podem ser fornecidas por conveniência. Em caso de conflito ou de inconsistência entre uma versão traduzida e a versão em inglês, a versão em inglês prevalecerá, na medida permitida pela lei aplicável. Se você mora no Brasil, a versão em português se aplica a você e prevalece sobre a versão em inglês.
 
 <br><br><br>
 // //============================================================
@@ -1080,4 +1080,4 @@ Para questões jurídicas, de suporte ou relacionadas a estes Termos:
 
 ## Idioma
 
-Estes Termos e a Política de Privacidade são redigidos em inglês. Traduções podem ser fornecidas por conveniência. Em caso de conflito ou de inconsistência entre uma versão traduzida e a versão em inglês, a versão em inglês prevalecerá, na medida permitida pela lei aplicável. Se você mora no Brasil, a versão em português se aplica a você e prevalece sobre a versão em inglês. [[DECIDE with counsel: keep or delete the previous sentence]]
+Estes Termos e a Política de Privacidade são redigidos em inglês. Traduções podem ser fornecidas por conveniência. Em caso de conflito ou de inconsistência entre uma versão traduzida e a versão em inglês, a versão em inglês prevalecerá, na medida permitida pela lei aplicável. Se você mora no Brasil, a versão em português se aplica a você e prevalece sobre a versão em inglês.
