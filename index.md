@@ -1,12 +1,12 @@
 # POLÍTICA DE PRIVACIDADE DO QUIX CHAT E TERMOS DE USO DO QUIX CHAT
 <br><br>
 # Política de Privacidade do Quix Chat
-<sub>Versão PP-2026-12-06_v02 r1 (português do Brasil)</sub>
+<sub>Versão PP-2026-12-09_v01 r1 (português do Brasil)</sub>
 
 <br>
-Data de vigência: 6 de dezembro de 2026
+Data de vigência: 9 de dezembro de 2026
 
-Última atualização: 6 de dezembro de 2026
+Última atualização: 9 de dezembro de 2026
 
 
 Esta Política de Privacidade explica como o Quix Chat trata dados pessoais quando você usa o aplicativo móvel Quix Chat, os sites relacionados, os canais de suporte e os serviços de servidor (em conjunto, os “Serviços”).
@@ -89,13 +89,14 @@ Podemos coletar:
 - histórico de novo pareamento de contatos e metadados de entrada e convite por link, como a validade dos códigos e os limites de uso;
 - registros (logs) de segurança, de prevenção a fraudes e de prevenção a abusos, telemetria operacional e diagnósticos de erro;
 - seu endereço IP, que toda conexão com nossos servidores carrega, e a versão e a plataforma do aplicativo que você usa.
+- registros de acesso: a data e a hora de cada login e de cada renovação de sessão, o endereço IP usado e o identificador da sua conta (Seção 12, “Registros de acesso”).
 
 ### 3.3 Informações do seu aparelho
 
 Dependendo das suas permissões e dos recursos que você usa, o Quix Chat pode acessar:
 
 - o microfone, para mensagens de voz, mensagens de vídeo, chamadas de voz e chamadas de vídeo;
-- a câmera, para mensagens de vídeo, chamadas de vídeo e fotos de perfil;
+- a câmera, para mensagens de vídeo, chamadas de vídeo e para ler o código QR de um contato;
 - a galeria de fotos ou o seletor de arquivos, para anexos e fotos de perfil. Quando você anexa um PDF, escolhe um único arquivo pelo seletor de arquivos do próprio aparelho; o Quix Chat recebe apenas o arquivo selecionado e não navega nem acessa seus outros arquivos ou o armazenamento do aparelho;
 - os contatos, se você escolher sincronizá-los ou usar recursos baseados em contatos;
 - as permissões de notificação;
@@ -396,6 +397,7 @@ A tabela abaixo mostra a base legal que usamos para cada finalidade, segundo o R
 | Exibir e medir anúncios, somente se os anúncios estiverem ativados | Identificador de publicidade, dados do aparelho, interações com anúncios | Consentimento (art. 6(1)(a)) | Consentimento (art. 7º, I) |
 | Responder a solicitações de suporte e de privacidade | Sua solicitação e seus dados de contato | Obrigação legal, para solicitações de privacidade (art. 6(1)(c)); legítimo interesse, para o suporte (art. 6(1)(f)) | Cumprimento de obrigação legal (art. 7º, II); execução de contrato (art. 7º, V) |
 | Cumprir a lei, responder a pedidos legítimos de autoridades e estabelecer, exercer ou defender direitos em processos | Os dados de que cada caso precisa | Obrigação legal (art. 6(1)(c)); legítimo interesse (art. 6(1)(f)) | Cumprimento de obrigação legal (art. 7º, II); exercício regular de direitos (art. 7º, VI) |
+| Manter registros de acesso: data, hora e endereço IP de cada login e de cada renovação de sessão (Seção 12, “Registros de acesso”) | Identificadores de conta e de sessão, endereço IP, data e hora, um hash do seu endereço de e-mail | Legítimo interesse na segurança das contas, na investigação de abusos e na resposta a pedidos legítimos, e em cumprir para todos a lei brasileira de guarda de registros, porque um endereço IP não mostra com segurança quem está no Brasil (art. 6(1)(f)) | Cumprimento de obrigação legal: Marco Civil da Internet, Lei nº 12.965/2014, art. 15 (art. 7º, II) |
 | Manter os Serviços funcionando e melhorá-los | Registros (logs), versão do aplicativo, tipo de aparelho, dados de erros | Legítimo interesse (art. 6(1)(f)) | Legítimo interesse (art. 7º, IX) |
 | Proteger a vida ou a segurança física de alguém em uma emergência | Os dados de que a emergência precisa | Interesses vitais (art. 6(1)(d)) | Proteção da vida ou da incolumidade física (art. 7º, VII) |
 
@@ -461,6 +463,7 @@ Os pedidos feitos a partir do cardápio de um grupo são excluídos dos nossos s
 Outros prazos de retenção:
 
 - registros (logs) do servidor, que incluem endereços IP e localização aproximada: cerca de 7 dias;
+- registros de acesso: 6 meses (veja “Registros de acesso” abaixo);
 - registros usados para limitar a frequência de solicitações, que podem incluir um endereço IP: cerca de 5 minutos;
 - backups diários do nosso banco de dados: 7 dias;
 - registros de moderação: conforme descrito na Seção 7.6;
@@ -470,6 +473,8 @@ Outros prazos de retenção:
 Quando uma conversa ou uma mensagem é excluída — por exemplo, quando você exclui um contato, apaga o histórico de uma conversa ou exclui um grupo —, as fotos, os documentos PDF, as mensagens de voz e os vídeos criptografados anexados a ela entram na fila para exclusão do nosso armazenamento e são removidos por uma rotina automática. Como garantia adicional, nossos sistemas também removem qualquer mídia de mensagem armazenada que não esteja mais ligada a uma mensagem, normalmente em cerca de 7 dias.
 
 Quando você exclui sua conta, excluímos os dados ou os desidentificamos conforme nossas regras de retenção e nossas obrigações legais. Alguns dados podem permanecer por mais tempo em registros (logs), backups, registros jurídicos ou registros necessários para a defesa em processos ou para evitar abusos.
+
+**Registros de acesso.** A lei brasileira (Marco Civil da Internet, Lei nº 12.965/2014, art. 15) exige que os aplicativos guardem, por 6 meses, o registro de quando foram usados e a partir de qual endereço IP. Cumprimos essa obrigação registrando, para todas as contas, a data e a hora (em UTC) e o endereço IP de cada login e de cada renovação de sessão, que o aplicativo faz regularmente enquanto está em uso. Também guardamos um hash do endereço de e-mail da conta (um código calculado a partir dele), para que os registros possam ser encontrados mesmo depois que a conta for excluída. Guardamos esses registros para todos, porque um endereço IP não mostra com segurança quem está no Brasil. Eles são mantidos em sigilo, separados dos nossos outros dados e acessíveis somente à nossa equipe, e não os usamos para publicidade nem para criar perfis. Só os fornecemos quando a lei exige; pela lei brasileira, somente mediante ordem judicial. Eles são excluídos automaticamente cerca de uma semana depois de completarem 6 meses; excluir sua conta não os exclui antes disso. Só guardamos os registros de alguém por mais tempo enquanto estiver em vigor um pedido de uma autoridade para preservá-los (Marco Civil, art. 15, §2º) ou uma retenção legal.
 
 ## 13. Seus direitos
 
@@ -604,7 +609,7 @@ Você pode atualizar certas informações da conta diretamente no aplicativo. Se
 Você pode pedir a exclusão da sua conta e dos dados associados. Com a exclusão:
 
 - os dados da conta ativa serão removidos ou desidentificados conforme nossas regras de retenção;
-- certos dados podem ser mantidos por um período limitado em backups, registros (logs), registros jurídicos ou registros de segurança;
+- certos dados podem ser mantidos por um período limitado em backups, registros (logs), registros jurídicos ou registros de segurança, incluindo os registros de acesso descritos na Seção 12, que são guardados por 6 meses;
 - os dados mantidos podem continuar sendo usados quando necessário para prevenção a fraudes, prevenção a abusos, cumprimento da lei, solução de disputas ou defesa em processos.
 
 **Quando a exclusão pode esperar.** Se sua conta for objeto de uma denúncia de segurança ainda em análise, ou de uma retenção legal ativa, podemos adiar a exclusão até que a análise ou a retenção termine, e vamos informar o motivo quando você tentar excluí-la. Depois disso, as denúncias de segurança sobre sua conta, e as denúncias que você fez, são mantidas sem vínculo com sua conta pelos prazos descritos na Seção 7.6.
@@ -711,6 +716,10 @@ A Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, EUA, é a controladora dos 
 
 A Seção 9 indica, para cada finalidade, a base legal que usamos segundo o artigo 7º da LGPD.
 
+### Registros de acesso (Marco Civil da Internet)
+
+Como exige o artigo 15 do Marco Civil da Internet (Lei nº 12.965/2014), guardamos os registros de acesso ao aplicativo (data, hora e endereço IP de cada login e de cada renovação de sessão) por 6 meses, em sigilo, e só os fornecemos mediante ordem judicial (art. 10, §1º). A Seção 12, “Registros de acesso”, traz os detalhes.
+
 ### Seus direitos
 
 Nos termos do artigo 18 da LGPD, você pode nos pedir, gratuitamente:
@@ -758,11 +767,11 @@ Estes Termos e a Política de Privacidade são redigidos em inglês. Traduções
 <br><br><br>
 
 # Termos de Uso do Quix Chat
-<sub>Versão TOU-2026-12-06_v02 r1 (português do Brasil)</sub>
+<sub>Versão TOU-2026-12-09_v01 r1 (português do Brasil)</sub>
 
 <br>
-Data de vigência: 6 de dezembro de 2026
-Última atualização: 6 de dezembro de 2026
+Data de vigência: 9 de dezembro de 2026
+Última atualização: 9 de dezembro de 2026
 
 Estes Termos de Uso (“Termos”) regem seu acesso ao Quix Chat e aos serviços, softwares e recursos relacionados (os “Serviços”), e o uso que você faz deles.
 
